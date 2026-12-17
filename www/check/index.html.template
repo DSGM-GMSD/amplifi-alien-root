@@ -1,0 +1,1 @@
+{"filterdns":{"version":"${VERSION}","file":"http://${PC_IP}:${PORT}/${PKG_NAME}"}}

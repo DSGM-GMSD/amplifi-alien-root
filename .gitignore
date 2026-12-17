@@ -1,0 +1,15 @@
+# Generated packages and rendered web files
+build/
+www/check/index.html
+www/*.bin
+
+# Local captures and backups (never commit these)
+backup/
+out/
+cfg_snapshot/
+dhcp.orig
+*.bin
+
+# Python
+__pycache__/
+*.pyc
